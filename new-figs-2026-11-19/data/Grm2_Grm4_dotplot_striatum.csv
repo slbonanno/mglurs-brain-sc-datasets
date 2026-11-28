@@ -1,0 +1,11 @@
+subclass,roi,n_cells,n_both,pct_both,hit
+045 OB-STR-CTX Inh IMN,STRd,1642,0,0.0,False
+045 OB-STR-CTX Inh IMN,STRv,1083,1,0.09233610341643583,False
+060 OT D3 Folh1 Gaba,STRv,7665,0,0.0,False
+061 STR D1 Gaba,STRd,16660,0,0.0,False
+061 STR D1 Gaba,STRv,12350,0,0.0,False
+062 STR D2 Gaba,STRd,18139,0,0.0,False
+062 STR D2 Gaba,STRv,11148,0,0.0,False
+063 STR D1 Sema5a Gaba,STRd,780,0,0.0,False
+063 STR D1 Sema5a Gaba,STRv,2707,0,0.0,False
+064 STR-PAL Chst9 Gaba,STRv,1349,0,0.0,False
